@@ -1,0 +1,52 @@
+
+ .span1{
+    color: yellow;
+ }
+ .h11{
+    text-align: center;
+    font-size: 50px;
+ }
+ .container{
+    width: 80%;
+    height: auto;
+    background-color: rgb(203, 99, 99);
+ }
+ .p1{
+    font-size: 40px;
+    display: inline;
+    margin: 10px;
+ }
+ .div3{
+    display: flex;
+    justify-content: space-between;
+ }
+.bigbox{
+    width: 300px;
+    height: 300px;
+    background-color: black;
+}
+.box{
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 80px;
+    padding: 10px;
+}
+.img4{
+   width: 300px;
+   height: 150px;
+   display: inline;
+}
+.text3{
+   color: white;
+   text-align: center;
+   font-size: 18px;
+   font-weight: bold;
+}
+.p5{
+   color: white;
+}
+
+.box2{
+
+}
